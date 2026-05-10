@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": ".",
+  },
+  "include": ["./**/*.ts"],
+  "exclude": [
+    ".claude/**",
+    ".codellm/**",
+    "coverage/**",
+    "Original/**",
+    "node_modules/**",
+    "dist/**",
+    "**/*.test.ts",
+    "vitest.config.ts",
+  ],
+}
