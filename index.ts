@@ -1705,7 +1705,7 @@ if (!process.env.VITEST) {
   installProcessCleanupHandlers();
   const args = process.argv.slice(2);
   if (args.length === 0) {
-    console.error("Usage: mcp-server-filesystem [allowed-directories...]");
+    console.error("Usage: filesystem-ts [allowed-directories...]");
     console.error("Note: Allowed filesystem roots can be provided via:");
     console.error("  1. Command-line arguments (shown above)");
     console.error("  2. MCP roots protocol (if client supports it)");

@@ -3,7 +3,7 @@ FROM node:22.12-alpine AS builder
 WORKDIR /app
 
 # Copy configuration and source files needed for build
-# Assumes the Docker build context is the 'filesystem-server' directory
+# Assumes the Docker build context is the 'filesystem-ts' directory
 COPY package.json package-lock.json ./
 COPY tsconfig.json tsconfig.base.json ./
 COPY index.ts constants.ts path-utils.ts lib.ts ./

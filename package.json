@@ -8,11 +8,13 @@
     "node": ">=18"
   },
   "bin": {
-    "filesystem-ts": "dist/index.js",
-    "mcp-server-filesystem": "dist/index.js"
+    "filesystem-ts": "dist/index.js"
   },
   "files": [
-    "dist"
+    "dist/constants.js",
+    "dist/index.js",
+    "dist/lib.js",
+    "dist/path-utils.js"
   ],
   "scripts": {
     "build": "tsc && shx chmod +x dist/*.js",
