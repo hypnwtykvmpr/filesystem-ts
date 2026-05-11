@@ -2,6 +2,21 @@
   "name": "filesystem-ts",
   "version": "2.0.0",
   "description": "Standalone TypeScript MCP server for filesystem access",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "filesystem",
+    "file-system",
+    "file-operations",
+    "read-file",
+    "write-file",
+    "edit-file",
+    "file-search",
+    "directory-tree",
+    "typescript",
+    "nodejs"
+  ],
   "license": "MIT",
   "type": "module",
   "engines": {

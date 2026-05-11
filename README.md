@@ -6,6 +6,12 @@ Standalone TypeScript server implementing the Model Context Protocol (MCP) for f
 
 Originally derived from [`modelcontextprotocol/servers/src/filesystem`](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem). This fork is maintained independently and is not affiliated with or published by the upstream MCP servers project.
 
+## Maintenance Policy
+
+This repository is public for source availability and transparency. It is offered as-is and is not maintained as a public project.
+
+External pull requests are not accepted. Changes may be made by the repository owner at the owner's discretion, but no support, roadmap, compatibility commitment, release cadence, or ongoing maintenance is promised. If you want different behavior, policy, packaging, or maintenance priorities, fork the project under the MIT License and maintain your own version.
+
 ## Features
 
 - **Read/write/append files** with encoding support, BOM detection, binary content warnings, parent directory creation, and safe overwrite via atomic writes
